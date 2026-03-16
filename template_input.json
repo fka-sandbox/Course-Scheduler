@@ -1,0 +1,80 @@
+{
+  "courses": [
+    {
+      "code": "DEPT101",
+      "name": "Course Name",
+      "credits": 3,
+      "enrollment": 30,
+      "semesters_offered": ["Fall", "Spring"],
+      "prerequisites": [],
+      "preferred_time_patterns": null,
+      "sections_needed": 1
+    },
+    {
+      "code": "DEPT201",
+      "name": "Another Course",
+      "credits": 4,
+      "enrollment": 40,
+      "semesters_offered": ["Fall"],
+      "prerequisites": ["DEPT101"],
+      "preferred_time_patterns": ["TTH"],
+      "sections_needed": 1
+    },
+    {
+      "code": "DEPT102",
+      "name": "High Enrollment Course",
+      "credits": 3,
+      "enrollment": 100,
+      "semesters_offered": ["Fall", "Spring"],
+      "prerequisites": [],
+      "preferred_time_patterns": ["MWF"],
+      "sections_needed": 2
+    }
+  ],
+
+  "professors": [
+    {
+      "name": "Dr. LastName",
+      "qualified_courses": ["DEPT101", "DEPT201"],
+      "max_courses_per_semester": 3,
+      "available_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "earliest_start": 8,
+      "latest_end": 17,
+      "preferred_days": null,
+      "semesters_active": ["Fall", "Spring"]
+    },
+    {
+      "name": "Dr. OtherName",
+      "qualified_courses": ["DEPT102"],
+      "max_courses_per_semester": 2,
+      "available_days": ["Mon", "Wed", "Fri"],
+      "earliest_start": 10,
+      "latest_end": 16,
+      "preferred_days": ["Mon", "Wed", "Fri"],
+      "semesters_active": ["Fall"]
+    }
+  ],
+
+  "rooms": [
+    {
+      "name": "Room 101",
+      "capacity": 30
+    },
+    {
+      "name": "Room 201",
+      "capacity": 60
+    },
+    {
+      "name": "Lecture Hall A",
+      "capacity": 120
+    }
+  ],
+
+  "constraints": {
+    "semesters": ["Fall 2026", "Spring 2027"],
+    "prefer_mwf_for_3_credit": true,
+    "prefer_tth_for_4_credit": true,
+    "avoid_8am": false,
+    "balance_load_across_semesters": true
+  }
+}
